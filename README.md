@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:ED8B00,50:6DB33F,100:4479A1&height=150&text=Aryaveer%20Pratap%20Singh&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20-%20Java%20and%20Spring%20Boot&descAlignY=65&descSize=15&descColor=ffffff"/>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0D1117,50:1a1a2e,100:16213e&height=160&text=Aryaveer%20Pratap%20Singh&fontSize=36&fontColor=6DB33F&fontAlignY=45&desc=Java%20%7C%20Spring%20Boot%20%7C%20MySQL%20%7C%20JWT&descAlignY=68&descSize=16&descColor=ffffff"/>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&pause=1200&color=6DB33F&center=true&vCenter=true&width=560&lines=Building+production-grade+REST+APIs;Java+%7C+Spring+Boot+%7C+MySQL+%7C+JWT;Ex-Software+Engineer+Intern+%40+CNH+Industrial+Capital"/>
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=16&pause=1200&color=6DB33F&center=true&vCenter=true&width=560&lines=Ex-Software+Engineer+Intern+%40+CNH+Industrial+Capital;Building+production-grade+REST+APIs"/>
 
 <br/>
 
@@ -59,10 +59,15 @@ Built during a Software Engineering internship at CNH Industrial Capital for the
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
 </div>
 
 <br/>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:4479A1,50:6DB33F,100:ED8B00&height=80"/>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:16213e,50:1a1a2e,100:0D1117&height=80"/>
 </div>
