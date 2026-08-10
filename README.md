@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6DB33F,100:ED8B00&height=160&section=header&text=Aryaveer%20Pratap%20Singh&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%C2%B7%20Java%20%26%20Spring%20Boot&descAlignY=58&descSize=17"/>
+<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:ED8B00,50:6DB33F,100:4479A1&height=150&text=Aryaveer%20Pratap%20Singh&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20-%20Java%20and%20Spring%20Boot&descAlignY=65&descSize=15&descColor=ffffff"/>
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&pause=1200&color=6DB33F&center=true&vCenter=true&width=560&lines=Building+production-grade+REST+APIs;Java+%7C+Spring+Boot+%7C+MySQL+%7C+JWT;Ex-Software+Engineer+Intern+%40+CNH+Industrial+Capital"/>
 
@@ -63,6 +63,6 @@ Built during a Software Engineering internship at CNH Industrial Capital for the
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6DB33F,100:ED8B00&height=100&section=footer"/>
-
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:4479A1,50:6DB33F,100:ED8B00&height=80"/>
 </div>
