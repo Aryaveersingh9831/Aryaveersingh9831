@@ -1,73 +1,130 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0D1117,50:1a1a2e,100:16213e&height=160&text=Aryaveer%20Pratap%20Singh&fontSize=36&fontColor=6DB33F&fontAlignY=45&desc=Java%20%7C%20Spring%20Boot%20%7C%20MySQL%20%7C%20JWT&descAlignY=68&descSize=16&descColor=ffffff"/>
+# Aryaveer Pratap Singh
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=16&pause=1200&color=6DB33F&center=true&vCenter=true&width=560&lines=Ex-Software+Engineer+Intern+%40+CNH+Industrial+Capital;Building+production-grade+REST+APIs"/>
+### Backend-Focused Software Engineer | Java • Spring Boot • REST APIs
 
-<br/>
+Building backend systems with a focus on **clean architecture, security, databases, and real-world workflows**.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aryaveer-pratap-singh-469126332/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:aryaveersingh165@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aryaveer-pratap-singh-469126332/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:aryaveersingh165@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Aryaveersingh9831)
 
 </div>
 
-<br/>
+---
 
-## About
+## 👨‍💻 About Me
 
-- 🎓 B.Tech CSE (IoT & Intelligent Systems), Manipal University Jaipur — GPA 8.84
-- 💼 Ex-Software Engineer Intern @ **CNH Industrial Capital** — built FieldXpense end-to-end
-- 🎯 Targeting SDE roles — backend systems, Java, Spring Boot
+- 🎓 **B.Tech CSE — IoT & Intelligent Systems**, Manipal University Jaipur
+- 📈 **CGPA: 8.84**
+- 💼 Former **Software Engineering Intern @ CNH Industrial Capital**
+- 🔧 Backend-focused: **Java, Spring Boot, Spring Security, REST APIs, MySQL**
+- 🧠 Actively strengthening **Data Structures & Algorithms** through LeetCode
+- 🎯 Targeting **Software Development Engineer** roles
 
-<br/>
+I prefer building systems that solve an actual problem over collecting technologies. My strongest area is backend engineering, particularly API design, authentication, authorization, and database-backed applications.
 
-## Featured Project
+---
 
-### FieldXpense — Role-Based Expense Reimbursement Platform
+## 🚀 Featured Work
 
-Built during a Software Engineering internship at CNH Industrial Capital for the Retail Operations team.
+### FieldXpense — Expense Reimbursement Platform
 
-**6 entities · 25 REST endpoints · JWT auth with 3-tier RBAC · auto-escalation above ₹5,000**
+An enterprise-style expense management platform built during my software engineering internship at **CNH Industrial Capital**.
 
-`Spring Boot 3` `Spring Security` `MySQL` `JWT` `React` `TypeScript`
+**What I built:**
+- Role-based expense workflow for employees, managers, and finance teams
+- **JWT authentication + 3-tier role-based access control**
+- **25 REST API endpoints** across the core workflow
+- Automatic escalation for expenses above **₹5,000**
+- Expense submission, approval, reimbursement, and tracking
+- Receipt upload and management
 
-**[→ View Repository](https://github.com/Aryaveersingh9831/FieldXpense)**
+**Stack:** `Java 17` `Spring Boot 3` `Spring Security` `MySQL` `JWT` `React` `TypeScript`
 
-<br/>
+**[View Repository →](https://github.com/Aryaveersingh9831/FieldXpense)**
 
-## Other Projects
+---
 
-**MediBhavan** — Full-stack medical records platform · Spring Boot, MongoDB, JWT, Docker
-**[→ View Repository](https://github.com/Aryaveersingh9831/Medibhavan)**
+### MediBhavan — Medical Records Platform
 
-**Inventory & Billing System** — Console-based CRUD system in C with GST billing
-**[→ View Repository](https://github.com/Aryaveersingh9831/Inventory-Billing-System)**
+Backend-focused platform for managing medical records and connected healthcare workflows.
 
-<br/>
+- RESTful backend architecture with Spring Boot
+- JWT-based authentication and Spring Security
+- MongoDB persistence
+- Modular controller, service, repository, and model layers
+- Dockerized development environment
 
-## Tech Stack
+**Stack:** `Java 17` `Spring Boot 3` `Spring Security` `MongoDB` `Docker`
+
+**[View Repository →](https://github.com/Aryaveersingh9831/Medibhavan)**
+
+---
+
+### Inventory & Billing System
+
+A C-based inventory and billing system implementing CRUD operations, stock management, and GST-based billing logic.
+
+**Stack:** `C`
+
+**[View Repository →](https://github.com/Aryaveersingh9831/Inventory-Billing-System)**
+
+---
+
+## 🛠️ Tech Stack
+
+### Backend
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square)
+
+### Databases & Infrastructure
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+### Frontend
+
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+### Fundamentals
+
+`Data Structures & Algorithms` `OOP` `DBMS` `Operating Systems` `Computer Networks` `SQL`
+
+---
+
+## 📚 Currently Working On
+
+- Advanced **Spring Boot & Spring Security**
+- **DSA in Java** and consistent LeetCode practice
+- Database design and backend architecture
+- Docker and deployment fundamentals
+- Building stronger, production-oriented backend projects
+
+---
+
+## 📊 GitHub Activity
 
 <div align="center">
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aryaveersingh9831&show_icons=true&hide_border=true&rank_icon=github&theme=transparent)
 
 </div>
 
-<br/>
+---
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:16213e,50:1a1a2e,100:0D1117&height=80"/>
+
+**Build useful things. Understand the fundamentals. Keep improving.**
+
 </div>
