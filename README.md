@@ -21,7 +21,6 @@
 
 B.Tech CSE (IoT & Intelligent Systems) student at **Manipal University Jaipur**, focused on backend software engineering.
 
-- 🎓 CGPA: **8.84**
 - 💼 Former Software Engineering Intern @ **CNH Industrial Capital**
 - ☕ **Java • Spring Boot • Spring Security**
 - 🗄️ **MySQL • MongoDB**
